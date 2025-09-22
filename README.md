@@ -76,3 +76,6 @@ So yeah, codex just made this thing unprompted, and offered to build this repo w
 
 ## License
 MIT
+
+## More
+- How-to (first-person write-up): docs/how-to/index.md

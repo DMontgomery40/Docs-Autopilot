@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docs-autopilot"
+version = "0.1.0"
+description = "LLM-assisted instructional documentation updates from code changes (MkDocs + mike)"
+readme = "README.md"
+authors = [{name="Faxbot Team"}]
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+  "requests>=2.31.0",
+]
+
+[project.scripts]
+docs-autopilot = "docs_autopilot.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
